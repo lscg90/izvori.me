@@ -1,5 +1,5 @@
 {
- "provjereno": "2026-12-06T02:36:23.503583+00:00",
+ "provjereno": "2026-12-06T10:27:39.729379+00:00",
  "stavke": [
   {
    "opstina": "Podgorica",
@@ -90,6 +90,14 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BbW5PV1RPTUR4bGlVWFN1U3hCWVRUd3Vnd0FIU3hBbVBrTU12SkVLU0Nyd3pqRDBVN0hXTC1aM2E5dkN3ZU9DQ3NMWHgydWZGZlJ0SFpNU2ZRdUtHQmo3TVpueDRzZw?oc=5"
   },
   {
+   "opstina": "Budva",
+   "d": "2026-11-30",
+   "s": "ok",
+   "t": "Voda u Budvi ponovo bezbjedna za piće",
+   "src": "Vijesti.me",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUEpueWhlX2VkajZLNllBeEJ6VUxyNzA2S1lLelo4bEV4eWtCMjVGamZKNDgyMG1OVDEyVjByVHRKVllXaHUzVG9HV2ZiWXItdzVZVUprQXN2QnA1eVNZMFg3RU5qNWJIMGRYOWw4cGIyU0FSdkZ3MmlpemhEaldDdkxPRmozMkNYZ2RV0gF7QVVfeXFMTkZDVFBwN0tROEpNYkVQMHFkRVJMZDc2cklGWTh3bVF4TGxMMjdSeUZZQzB5RkYtcEZ1ZExnLTdhbENEY2YyQkZ2MFpBTGtlRkJWcm9XblBnb0dUeDRqSXRQNXoxR1M3bTZzX2dFbVJ6SWV2OUpTTVZQT0JR?oc=5"
+  },
+  {
    "opstina": "Bijelo Polje",
    "d": "2026-11-27",
    "s": "info",
@@ -112,6 +120,14 @@
    "t": "Bar: Voda sa izvorišta Bolje sestre nije za piće",
    "src": "Adria TV Portal",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEpzVHpjMkFWLUdyLThhRTloeHh5bmJHOXh4QlhFMjg1Z3NpTGJpTFpfYzJrYWM5d1JnanhWLUVOSVlPdHZCVlNUX3FqTGpUY0g2RzBkQnJ1M3VUSHYwQnJuR1lwU2w2ZTlwWjlWdUNmamVFZGQxbjl6TVFZVVJZb0RhWjhPRkhfY2RnY1RB?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-27",
+   "s": "boil",
+   "t": "Voda sa Mareze za piće nakon prokuvavanja",
+   "src": "Gradski portal",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSZFJmNjhqbEx0dTBCT18tNlhqSmtGMXNGLU1UWm52LVhHSkpFSS03dXBaeHN5R0NWa1ZxTFV5X3YyQ2hhMHpBUTZ0d09keUtKLXFKWlFSQUNrV2dQQzlQVGNzalk0amdoNEJoTFJaN1JIVVhBcWxCY0pMWQ?oc=5"
   },
   {
    "opstina": "Podgorica",
@@ -176,6 +192,14 @@
    "t": "Budva: Usljed zamućenja lokalnih izvorišta, voda iz slavina nije za piće",
    "src": "Vijesti.me",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV1JaeWJrVk1wbXFOMW5YQ1otR01JaEp4VTlzdUpSV1BHZkZFaFhyakZ1WkVPWkhadEZSbW5DUkRJN1pWRDJpNkJ5VTJkSTVWWTVCaGZUTEJaSTZFM2tPRlp4endQY3FUMGZRTGo3Sk5feEZRY2lZSDFBMkNVWUZFSUdBaDV0WXRNenp5c05WNkZFZE9rNzdRQ1c0M3MwNXNVajlrRXRDTXRWajdaX1FDVnpLY3lqa3PSAacBQVVfeXFMT19veTVFMUhhZUszMHhJTGZLcVhoLVFYMjZJQWxzN1BlaEVUalZPVG1aM00zdUNDb1ZmQ0tpQmFnaGlnMzhBVm9PbU1CMFVvVmtsTWZmczFhOFVIRzRnaC02TzNKYmRBU2YtRk11ZC1TR3l0MVVsVVVnQVBremc5eVpiYlQwVGlHRnJ6aDk3MFd3NExSVGplSzg3c3ZXZWRBMG9YV3JEdGM?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-26",
+   "s": "no",
+   "t": "ДАН - Voda sa Mareze nije za piće ni prokuvana",
+   "src": "Dan",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YeElRU1d2RHlmWEdBR0VCRlRmWnQwRWpKdWlYVmlPcUhfdHFrZDBtdkNuZU9SOEtHbUduWVpZU2ZTOUM5NVlVMUhfa2dkY0VEbkNpS2FUeldYMVRoaThnNWdkY1YzLTdVeVBOd2NOT0ZMS1gwYzNaN0tTNDQ5X00?oc=5"
   },
   {
    "opstina": "Podgorica",

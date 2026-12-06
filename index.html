@@ -15,7 +15,7 @@ button{padding:10px 18px;border:0;border-radius:999px;background:var(--blue);col
 #res{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}#res button{background:#fff;color:var(--ink);border:1px solid var(--line)}
 #msg{font-size:13px;margin-top:6px}
 .legend{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0 10px;font-size:13px;color:var(--mut)}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
-main{display:grid;grid-template-columns:3fr 2fr;gap:16px}@media(max-width:800px){main{grid-template-columns:minmax(0,1fr)}.lbl{display:none}}
+main{display:grid;grid-template-columns:3fr 2fr;gap:16px}@media(max-width:800px){main{grid-template-columns:minmax(0,1fr)}.lbl{display:none}#map{height:60vh;height:60svh;min-height:300px}}
 #map{height:72vh;min-height:420px;border-radius:22px;border:1px solid var(--line)}#map.leaflet-container{background:#fff;font-family:inherit}
 #panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;max-height:72vh;overflow:auto}#panel h2{margin:0 0 8px;font-size:28px}
 .badge{display:inline-block;color:#fff;border-radius:999px;padding:6px 14px;font-weight:600}
@@ -42,7 +42,7 @@ footer{padding:16px 0 32px;font-size:12px;color:var(--mut)}a{color:var(--blue)}
 <path id="stroke0_198_9" d="M505 98C505 138.593 472.093 171.5 431.5 171.5C390.907 171.5 358 138.593 358 98C358 57.4071 390.907 24.5 431.5 24.5C472.093 24.5 505 57.4071 505 98Z"/>
 </defs>
 </svg>
-</h1><p>Podaci o ispravnosti vode u Crnoj Gori</p></header>
+</h1><p>Voda za piće u Crnoj Gori, na jednom mjestu</p></header>
 <div class="wrap">
 <div class="bar"><input id="q" placeholder="Opština, izvorište ili naselje" aria-label="Pretraga"><button id="loc">Moja lokacija</button></div>
 <div id="res"></div><div id="msg" role="status"></div>
@@ -91,7 +91,7 @@ const TACKE={'Tuzi':[42.366,19.332],'Zeta':[42.335,19.231],'Gusinje':[42.562,19.
 let layers={},map,geo;
 const style=f=>({color:'#fff',weight:1.5,fillColor:ST[status(f.properties.name)][1],fillOpacity:.65});
 if(window.L){
-  map=L.map('map',{zoomSnap:0,maxZoom:12,attributionControl:false,maxBoundsViscosity:1});
+  map=L.map('map',{zoomSnap:0,maxZoom:12,attributionControl:false,maxBoundsViscosity:1,dragging:!matchMedia('(pointer: coarse)').matches});
   const g=geo=L.geoJSON(GEO,{style,onEachFeature:(f,l)=>{layers[f.properties.name]=l;l.bindTooltip(f.properties.name,{permanent:true,direction:'center',className:'lbl',offset:{'Herceg Novi':[-14,-12],'Tivat':[8,6]}[f.properties.name]||[0,0]});l.on('click',()=>show(f.properties.name))}}).addTo(map);
   // Mapa se ne može udaljiti niti pomjeriti van Crne Gore
   const fit=()=>{map.setMinZoom(0);map.setMaxBounds(null);map.fitBounds(g.getBounds(),{padding:[12,12],animate:false});map.setMinZoom(map.getZoom());map.setMaxBounds(map.getBounds())};

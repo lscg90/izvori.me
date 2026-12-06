@@ -1,10 +1,18 @@
 {
- "provjereno": "2026-12-06T02:01:05.388020+00:00",
+ "provjereno": "2026-12-06T02:36:23.503583+00:00",
  "stavke": [
   {
    "opstina": "Podgorica",
+   "d": "2026-12-02",
+   "s": "ok",
+   "t": "Voda sa Mareze ispravna za piće",
+   "src": "Radio televizija Nikšić",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13WExWQ0xfVnlYNTRFT0wxVFBBbnBkaUx2Tjc1bmN1anVJTXRaZnh5Y1AydUtvNnZjczF0SGhWUEJHamhJdmphUEE5WE45ZjN2QWlmYjU1czZ0ZmpDS0FaOWdWdnpVZC0zNkE?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
    "d": "2026-12-01",
-   "s": "mozda",
+   "s": "ok",
    "t": "Voda sa Mareze ispravna za piće",
    "src": "Vijesti.me",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMm5LMHdybWFlQ29RZFZvTnZCWF9fOFRaMndCSEZ5T1NSbThhcmFxX3p1aV9McU51dXJId1NkaWxobFREUjZ0VlFuZVBfczFUMmlNTVc2UGlwTEpPcFZrS3ViUzM4aG5yMmtoU0xpTVVUYmJKOGhGczV5LVRvVWFSNTZUTdIBc0FVX3lxTFBKM3c2YXNRa1Q4S19BMnBIa1RQSFdSRmw2NVRQQVRoanEzdzNqeWstUVZNLTBRSlQ5V3VuNGRlbmtVdk5XX2FqTXlpRXllZHNBTDRIcVdYUHFfZlRiUFlkaEhyWVJLeWVVcU5mNjA5ZW5ZWVE?oc=5"
@@ -12,7 +20,7 @@
   {
    "opstina": "Bijelo Polje",
    "d": "2026-12-01",
-   "s": "mozda",
+   "s": "ok",
    "t": "Voda iz gradskog vodovoda u Bijelom Polju ispravna za piće",
    "src": "Antena M",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnRZRGw1MEMyLUhMNE9fT04yTzhlZTBqWkdHb1U4eXU3dVQzT3BoVFNHa2RqaC1VTDBKVkZZSFFubkRGNF9Bck1lZ0VSbExWZDlpbGJ4OFFiV3NlZ0NUUmpZeW54U003VnNhZTNpWkRaRk4tR2hseDZWSWYyVmNPOXBUNF9tMnA3UFBtMGdNc1lNcGs?oc=5"
@@ -20,7 +28,7 @@
   {
    "opstina": "Podgorica",
    "d": "2026-12-01",
-   "s": "mozda",
+   "s": "ok",
    "t": "Voda sa Mareze ispravna za piće",
    "src": "Standard | Prije svega",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VcEljSnNxWGowODJ4cVlxMlJjNFhHeldLdkV1XzZpbnRhU0wyLTdHNFJ4RUliTnlBNHZrX3AwXzBLaGx6Nm14ZlFIMlhmbXlNRG82RGRmQnNfWGliUFNfZ0dxZTJiUlJNY2ZNTmotQUZyQQ?oc=5"
@@ -28,18 +36,218 @@
   {
    "opstina": "Podgorica",
    "d": "2026-12-01",
-   "s": "mozda",
+   "s": "ok",
    "t": "Voda sa Mareze ispravna za piće",
    "src": "Adria TV Portal",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84TF9kXzhfUkxrd1ZXT1BYaUdBUk45MF8tY3E4cGlsYnNQbHhERHdHcHNtYml5QkJqMGlCbG1HYWZMUmZzWUdqZnpuTF9lQ0ZDRHA1OXU4Z21RZ1NJeGs1RWNlbHByeVRGSEdLakcxM2Z5VFQ4ckJYb1IzYw?oc=5"
   },
   {
+   "opstina": "Podgorica",
+   "d": "2026-12-01",
+   "s": "boil",
+   "t": "Voda sa Mareze blago zamućena, može se koristiti nakon prokuvavanja",
+   "src": "RTCG",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXZxT1FNWEZ4a1NTN1E0QnplZmJLemdveDVYajhabVJwazg1Q25QWHBsa2R1U1NTcEVhNWxVRXgtUklDeGt2dUtPSWU0dWIwNWVkTl9PLUJVV2p3SzRrMlZIdEJ1Y2JGRkJBaGVJc01JeWRJX0N4Ym1KaUVyWmxpRi1HaV9rYzlXeVljd2ZVOXExa2hia2x6MGZORmEycktEUkNPWTRTQUhtRmtOaWZlRWR0Tlk?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-12-01",
+   "s": "ok",
+   "t": "Nakon 14 dana voda sa Mareze ispravna za piće",
+   "src": "Antena M",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2xSSEFUTUp1Y0k1bkFLclRVUzVjay0yMFRENUJXNm5WUk8wb3NuR2pJMHdsME02T1E3NkRPY29vTUN0NG1rMW9BMnNUSHMwbV9uVTY2RmJ2RnhoYnZyNS03TThHOWY1UzlheHlaM2pfS2JuYkZ6c2ZzcDU1bngyRzh3?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-12-01",
+   "s": "ok",
+   "t": "Voda sa Mareze ispravna za piće",
+   "src": "CdM",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EMUd6MWJuYXB4U01GTU83bjhvejhqcnRzamxHTUc3TFU1Mk5QQkFERnNpU0o2MWxSbWNwTmR5Mmc2eW91b2NWdUpseFlYVEhRMTE3OHJYeHFaS2JWMnA0YUhiLU51MWhPblVJMGNfVQ?oc=5"
+  },
+  {
+   "opstina": "Budva",
+   "d": "2026-11-30",
+   "s": "ok",
+   "t": "Voda u Budvi ponovo bezbjedna za piće",
+   "src": "Radio Televizija Budva",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVU1IZkZJT3owcjNvdmgwS3RIMUFETm92MFNibWVycUItSTRhRXd0dEVLeHkyZ19TTGpQV295REZDLXdBOFpIWDJ2TFNBSXpQX1R6dXF1eTVaTl9kV2NSUGRkMlNXTnQ1bmNzWlRFYWlnYVlELUtaUnI4NnFmMzFqdnpVQ0dFMXBXNGpkblNoVzVKQUk?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-30",
+   "s": "no",
+   "t": "Voda sa Mareze još nije za piće",
+   "src": "Portal Analitika",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Ca2ZLRXN3QzcyaU56dG1pU1k4WWl3QXRiMHg2LVRpOVBnbE1lcEJPaEVaaVUyYkEwQVZTR043YXVkNkFxUDZCaUZpUzQzcEVvVWpCektTUHB1cG5TSlA3RE9HNXV1amhEbUVKeFpqOU9KVVF0enBXZg?oc=5"
+  },
+  {
+   "opstina": "Budva",
+   "d": "2026-11-30",
+   "s": "ok",
+   "t": "Voda u Budvi ponovo bezbjedna za piće",
+   "src": "Borba.me",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BbW5PV1RPTUR4bGlVWFN1U3hCWVRUd3Vnd0FIU3hBbVBrTU12SkVLU0Nyd3pqRDBVN0hXTC1aM2E5dkN3ZU9DQ3NMWHgydWZGZlJ0SFpNU2ZRdUtHQmo3TVpueDRzZw?oc=5"
+  },
+  {
+   "opstina": "Bijelo Polje",
+   "d": "2026-11-27",
+   "s": "info",
+   "t": "Voda za piće u Bijelom Polju opet zamućena",
+   "src": "Antena M",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SdE9GeWhZYWo5YVozdHhkc1JoWlI4dWxBSjI3M3RWQTAzcVI2a0ExX1R0Y190Z1I5SDRpMTVZU2tUa2dnWWhxcjVkN1JocGdldXA2RlM4RVZWMWJMd09Xd1MzS1lJSVpJOUlVZExwZGlOZ2RnRDczdTYtYjVLUQ?oc=5"
+  },
+  {
+   "opstina": "Danilovgrad",
+   "d": "2026-11-27",
+   "s": "no",
+   "t": "Voda u Danilovgradu se ne preporučuje za piće ni nakon prokuvavanja",
+   "src": "CdM",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDUzdS1xR3lmV0NBVVpzZlYwUDMxRE9kWGZhdnVKa09feFRCWkFweGp2YzJfRnp1ZnNUSnZBanhhdW9TR0hMYWRvOHBYX0wxRGdNenFOemx6dVdVS1BZWWswVU1pTC01cm5OZkhIb2l6V25fTThOVzNnU1BVOXpCNVpJRktITUZPNklGR0h4eTlxYnpNQXN2aHdwUQ?oc=5"
+  },
+  {
+   "opstina": "Bar",
+   "d": "2026-11-27",
+   "s": "no",
+   "t": "Bar: Voda sa izvorišta Bolje sestre nije za piće",
+   "src": "Adria TV Portal",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEpzVHpjMkFWLUdyLThhRTloeHh5bmJHOXh4QlhFMjg1Z3NpTGJpTFpfYzJrYWM5d1JnanhWLUVOSVlPdHZCVlNUX3FqTGpUY0g2RzBkQnJ1M3VUSHYwQnJuR1lwU2w2ZTlwWjlWdUNmamVFZGQxbjl6TVFZVVJZb0RhWjhPRkhfY2RnY1RB?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-26",
+   "s": "no",
+   "t": "Voda sa Mareze nije za piće ni nakon prokuvavanja",
+   "src": "Antena M",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONF9wUkYtN1hTT0QtYXZEdFhDbWh6dzdYYmV1NU4tYUd4ZXRuVXYwaGh0WURPVVNiUVZFb1N6SDg3MjVyb0ZJcWlta1lLcGZmckotbmtabl8wWDl4cExaUWVRWUtoRzNIcm5CZFNVd2hYUlZHUXFFOVdERVRUMUd3Um9fU01KZUU?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-26",
+   "s": "no",
+   "t": "Voda sa Mareze nije za upotrebu ni nakon prokuvavanja",
+   "src": "RTCG",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFppNTdzR0Z5WjVtOXFYeDhTQkdhNURaUFVxaGx1OC1raS1rSEFoWDhBN09PcE1HcnBXTkVnTWphYnJlUlBzazV5MGpvM1ZnSWs2U1hfWFdlQWFLN0VuYUsyZnJpOHZMdDlpZ3Z5Z2gxSzdaX1Bla0NVbVZuYVN3RC1ZakFJYUFsaS1zTFkzajM5WF9qSmRKY2RXb3JNWnJMWEhwX1d2V1pmTy1XNmZz?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-26",
+   "s": "no",
+   "t": "Voda sa Mareze nije za piće ni nakon prokuvavanja",
+   "src": "CdM",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT0VQSDFQLVhkaEtDbzJ4eFRIOWJDcnZuR0RjdVVmdTNjMENiSGdGdlNueGZWZFJ4bFRJbXBYeExiYWVDUEp1X3R3dnB3QV8yWENINkFjR2dfbGFNa1VvcDBLV2RYcEJYMW5ObUZDTHRYRzBDN1ZiSy02ajQybkxZQm82THVLUQ?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-26",
+   "s": "no",
+   "t": "Voda sa Mareze nije za piće ni nakon prokuvavanja",
+   "src": "Vijesti.me",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanJ2b0xmWHBmZGNMbWtkUzEtSGpadU5NaWZLTXh4b2tUbmM4cnJiRDFWdlR4UHZkaE91Z3BfRHZBOWRPOWFtd1lwT2ZjcGpURzdNeHFPSUFxRndoeXpKLWF0cGt4ZkxzLVdqRXl3VjVVUEF6Y2ZmUVZyOWM4VVBpNm5Ldk94a0xUaElPQzZwMER2VW04bnNyU1RkTdIBiwFBVV95cUxQMkNHTWg3WnQxdFdTcUxNTVpMbkQ4aWpucmxEcGJjRHZsZ3RsRlNMUlBtS0ZvMWNXeGFwY3FGSTBQNVZqaHlrczBnUWFZVWM4VklWeHhDVHRZWXN5d1hGVDVLRDlOaTBpcWpRcmNyd3YtZWZ5NWtoYUQxNWFxWXk5c2UtYWc4d1lqVFY0?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-26",
+   "s": "no",
+   "t": "Voda u Danilovgradu ispravna, sa Mareze nije za upotrebu ni nakon prokuvavanja",
+   "src": "Volim Danilovgrad",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDM1c2R2bHc0emhQZzZSZVlET3dQTHN1RldhNXNjU0YwVVlsbHhFVFg2MER4OVIzaW5XZTBtRlZXaEZWYWppcmQtbWtvcmdGODROSVV0SGhVZzREaDc4dVpGR3FIb2FhRjJZVEI0NnJ5OG9DWktPam83QkhPVGlLallRemVyVmFiZ0xuSXFZanhkajliRm5nQ2twYWNCV2VJN0ZIOGx6ai14Zw?oc=5"
+  },
+  {
+   "opstina": "Danilovgrad",
+   "d": "2026-11-26",
+   "s": "no",
+   "t": "Voda u Danilovgradu ispravna, sa Mareze nije za upotrebu ni nakon prokuvavanja",
+   "src": "Volim Danilovgrad",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDM1c2R2bHc0emhQZzZSZVlET3dQTHN1RldhNXNjU0YwVVlsbHhFVFg2MER4OVIzaW5XZTBtRlZXaEZWYWppcmQtbWtvcmdGODROSVV0SGhVZzREaDc4dVpGR3FIb2FhRjJZVEI0NnJ5OG9DWktPam83QkhPVGlLallRemVyVmFiZ0xuSXFZanhkajliRm5nQ2twYWNCV2VJN0ZIOGx6ai14Zw?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-26",
+   "s": "no",
+   "t": "(VIDEO) Voda sa Mareze naglo zamućena, nije za piće ni prokuvavanje",
+   "src": "Gradski portal",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQmhYTE1taE9lZWYtNHdDbHdsWUJrNjJ5MUViUzJNYXY1VTY2ZF82LW13N3llYllxLTFuZlhKb0QyMHNHVzZCTm04Z0Z5UUdTMEZZWVRFTkpMeGFDcTlKZTQ2d3puWko0SmVoanpwQ00wbENtbGU4X3lXTnRfZnhzSXFvbUNLc2dHeFhkVEY1aHNwN3BUdU5j?oc=5"
+  },
+  {
+   "opstina": "Budva",
+   "d": "2026-11-26",
+   "s": "no",
+   "t": "Budva: Usljed zamućenja lokalnih izvorišta, voda iz slavina nije za piće",
+   "src": "Vijesti.me",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV1JaeWJrVk1wbXFOMW5YQ1otR01JaEp4VTlzdUpSV1BHZkZFaFhyakZ1WkVPWkhadEZSbW5DUkRJN1pWRDJpNkJ5VTJkSTVWWTVCaGZUTEJaSTZFM2tPRlp4endQY3FUMGZRTGo3Sk5feEZRY2lZSDFBMkNVWUZFSUdBaDV0WXRNenp5c05WNkZFZE9rNzdRQ1c0M3MwNXNVajlrRXRDTXRWajdaX1FDVnpLY3lqa3PSAacBQVVfeXFMT19veTVFMUhhZUszMHhJTGZLcVhoLVFYMjZJQWxzN1BlaEVUalZPVG1aM00zdUNDb1ZmQ0tpQmFnaGlnMzhBVm9PbU1CMFVvVmtsTWZmczFhOFVIRzRnaC02TzNKYmRBU2YtRk11ZC1TR3l0MVVsVVVnQVBremc5eVpiYlQwVGlHRnJ6aDk3MFd3NExSVGplSzg3c3ZXZWRBMG9YV3JEdGM?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-24",
+   "s": "info",
+   "t": "Pejović: I prije Veljeg brda smo imali zamućenje Mareze, voda bezbjedna za piće",
+   "src": "CdM",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3JLOVpHbHlyZU8zaWczY3pRdnRCMFJuT2dEYTh3MEZYUENQTHNfMEtwX1E0M2RERFlkdXhPRDhMQ0VRS2puRWdhNk9ZSVoxa1U5ZzlWRjl6cmdWWHRsdHhfeGZRdWx2LUVMYnFwaDg0cGRLdXZEdXpNZkVrQ2FKamdkWk92VU5QMDlVemtuYUk4OVpHVjJ2LXdSTmFXNkxCck4wUXVnejk?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-11-24",
+   "s": "ok",
+   "t": "Voda sa Mareze bezbjedna za piće",
+   "src": "CdM",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xY21BaldfOGtOMG5QUjExaGl5Tll6ZXptZEEtUThtazdlbGF1Q05GLXlxeUl6UHZXWXE4ZVNCZTlEaGpYNW9SdUdiX1p1bTg1WWNabno1ZW5GNGh3WUFRdktQQUh3ejZ3YXN4cW1XUQ?oc=5"
+  },
+  {
+   "opstina": "Danilovgrad",
+   "d": "2026-11-24",
+   "s": "ok",
+   "t": "Voda u Danilovgradu ispravna za piće",
+   "src": "Volim Danilovgrad",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94cTQxaEtUOVNzV3JFc2hqTDZxT2hrSFcyNWhSUk9tcXA5QzZhcEprOXMwbkgwY3dwZzhKR0FsQ2lobHRlcEpqcVV6ckJaVW1xTkY2T2cyT1o1ZEdXcHdROHFGZ0xjQlptUDh5Q3doSF9jTmdoLXc?oc=5"
+  },
+  {
+   "opstina": "Nikšić",
+   "d": "2026-11-23",
+   "s": "no",
+   "t": "U Bijelom Polju voda već dvanaesti dan nije za piće, u Nikšiću deseti, \"Ozon\" razmatra poziv na neplaćanje rač",
+   "src": "Vijesti.me",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONjBxemt5MFpNWVA4Mm92Y1R6NG0xR2VKVTM0OUdyOGM3ZkMwaUlrcHhDdWp4ak9ZcVNxZHBudE1YYzA4bXFXdmk1NjNxVDRKSzJBMDhaYXNWbnNYUFFxZXN5Z1Z0NFE1LWF2NUJScjZWYlRFOXd2NVVLdmdYckRLUkJHV2ZvbFlMSUxQbGNENS04dWVoblN2cFZhSWVGbWVGTTNJcGhiMzR2U1ZXczZwMU0xQWlsaE5ObEZsTFFPdWVwdFJJLVJSTWRhQUgyZlExQWozNFh6c1ZJODVXMERpYWxoNXTSAdsBQVVfeXFMTXpDZWE0aEo0ZHI3VElZLWE3eU1GWXpTVW9pZFA0MkpYWnBhbHZuSTkxdHNjcHRrVGVkbEhHRE9wVjBHWlRnUXJCTHNxQl9SOTlEaHl3cVBuZHZmUjZBUGxqTEdmSWdiV2lCN0NzN04zMDcyS1BzMDViWlZZck1ld1cwRXF2V1BkUjlub2l3QXhOZWtvajZEd2R2aFQwM3ZOMmxVdlNsYTJOZW1xUWRFQ1RtRE9nWTI3bDV2NnpoZmNWRVc1UFlHNlpzeWRlNE1NUGNKcjhIU3BsSXJV?oc=5"
+  },
+  {
+   "opstina": "Bijelo Polje",
+   "d": "2026-11-23",
+   "s": "no",
+   "t": "U Bijelom Polju voda već dvanaesti dan nije za piće, u Nikšiću deseti, \"Ozon\" razmatra poziv na neplaćanje rač",
+   "src": "Vijesti.me",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONjBxemt5MFpNWVA4Mm92Y1R6NG0xR2VKVTM0OUdyOGM3ZkMwaUlrcHhDdWp4ak9ZcVNxZHBudE1YYzA4bXFXdmk1NjNxVDRKSzJBMDhaYXNWbnNYUFFxZXN5Z1Z0NFE1LWF2NUJScjZWYlRFOXd2NVVLdmdYckRLUkJHV2ZvbFlMSUxQbGNENS04dWVoblN2cFZhSWVGbWVGTTNJcGhiMzR2U1ZXczZwMU0xQWlsaE5ObEZsTFFPdWVwdFJJLVJSTWRhQUgyZlExQWozNFh6c1ZJODVXMERpYWxoNXTSAdsBQVVfeXFMTXpDZWE0aEo0ZHI3VElZLWE3eU1GWXpTVW9pZFA0MkpYWnBhbHZuSTkxdHNjcHRrVGVkbEhHRE9wVjBHWlRnUXJCTHNxQl9SOTlEaHl3cVBuZHZmUjZBUGxqTEdmSWdiV2lCN0NzN04zMDcyS1BzMDViWlZZck1ld1cwRXF2V1BkUjlub2l3QXhOZWtvajZEd2R2aFQwM3ZOMmxVdlNsYTJOZW1xUWRFQ1RtRE9nWTI3bDV2NnpoZmNWRVc1UFlHNlpzeWRlNE1NUGNKcjhIU3BsSXJV?oc=5"
+  },
+  {
    "opstina": "Budva",
    "d": "2026-11-22",
-   "s": "mozda",
+   "s": "ok",
    "t": "Vodovod i kanalizacija Budva: Voda bezbjedna za piće",
    "src": "Radio televizija Nikšić",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGtvcFVEQTFFTXI5TUxiRTVuNWRyQzRWbFJ5OFVRa2s1UVV0cUMxaXdmRXJKdThMTFRNYjRuOE52NUJhci1FOTY2aE1VNUdScFE3amNBN19jMFpMVU1iZkMta0FQYTA5RVZFRnIzRnZDQzlnRVVNelltNUpDU2hSWEZR?oc=5"
+  },
+  {
+   "opstina": "Budva",
+   "d": "2026-11-22",
+   "s": "ok",
+   "t": "Vodovod i kanalizacija Budva: Voda bezbjedna za piće",
+   "src": "Vijesti.me",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0lHaTROd2d3bDVKenZOR2VtTDUxanNPN1lvR2hCQ2NaLWk2QnRGc3pScVg1ZlM3VEF0YzRKZmxmTm1LUGlGbDFDQzhBdnpDRDZ6YTU1LXc1ME12dzdHLWYxRnROcnJwcEM2Y3JSb0xJaHRmT1JuOXlMVWprWmc1N3BmNzVoWTFsdHFBWXVReDQ1eHVDeHUtM2xVazBWQdIBjgFBVV95cUxQZDdIX0s2SWd6YXQtYlQxN2RpX3FaMGd5NUU4SkZqaHZva1BXZGxDaVNLY2JhYkEyTVl6bWdkN0E4NU1mUG1RbDdUcDRzLUZzdjNVelVBYW1CNGlJUzdxVEd2Uzk3ZFp5NHFpTWUyTmFHS2o3WDdlSUVKckI5RUJhb0RGM3pFTmVNM2ZfOEpn?oc=5"
+  },
+  {
+   "opstina": "Nikšić",
+   "d": "2026-11-22",
+   "s": "no",
+   "t": "ДАН - Voda u Nikšiću i dalje nije za piće",
+   "src": "Dan",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oSThpSDFrTm8tSk5hQkNuZGVHVjhyVmlzVHVNdWpXYjB6MHRjUVpLTnVaN2RaZWM2YzlvbVJMRzcwaWE3V1NFQ1pQYXYwZ2w3WEt2aUV3emZCTmVmM3Q5ckN0Z2k2RnhhMkx1UzdxVTMtc0k5Z2xr?oc=5"
+  },
+  {
+   "opstina": "Budva",
+   "d": "2026-11-22",
+   "s": "ok",
+   "t": "Vodovod i kanalizacija Budva: Voda bezbjedna za piće",
+   "src": "Borba.me",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0teFJ0UlRIblR4cFNIQUpEQUdvUDlKaWxyYTloVHladmxXU2Q5Q0R4dFFON084aW9jX0YzVXFSNG14VTRZWTFxSG1VOHBsT2JjWGRDcGppdE4yUEN5cUV4SjJFWEEyY3QyVGNrYjgyb0p4SmZBdzM3TA?oc=5"
   }
  ]
 }

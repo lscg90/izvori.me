@@ -3,8 +3,8 @@ import json, re, datetime as dt, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
-# False: vijest "voda je ispravna" NE boji mapu zeleno dok je ne potvrdiš.
-AUTO_ISPRAVNA = False
+# True: jasna vijest "voda je ispravna" sama boji mapu zeleno. False: čeka potvrdu.
+AUTO_ISPRAVNA = True
 # Linkovi vijesti o ispravnosti koje si ručno provjerio.
 POTVRDJENO = []
 SAJTOVI = ("cdm.me", "vijesti.me", "rtcg.me", "antenam.net", "portalanalitika.me", "rtnk.me",
@@ -21,6 +21,9 @@ OPSTINE = {
  "Berane": r"Beran\w*", "Pljevlja": r"Pljevlj\w*", "Plav": r"Plav(?:u|a)?", "Mojkovac": r"Mojkov\w*",
  "Andrijevica": r"Andrijevi\w*", "Plužine": r"Plužin\w*", "Šavnik": r"Šavni\w*", "Žabljak": r"Žabljak\w*"}
 
+# Naslov o ispravnosti sa ovim riječima nije dovoljno jasan za zelenu boju
+NEJASNO = r"\b(nije|nisu|nijesu|još|uskoro|očekuj\w*|čeka\w*|biće|bit će|kada|kad|dok|osim|dio|dijel\w*|djelimičn\w*|naselj\w*|sel[ou]|možda|navodno|tvrdi\w*)\b"
+
 def ocijeni(naslov):
     t = naslov.lower()
     if not re.search(r"\bvod[aeiu]\b|vodom|vodovod", t): return None
@@ -29,7 +32,7 @@ def ocijeni(naslov):
     if "prokuva" in t: return "boil"
     if re.search(r"nije (za piće|ispravn|bezbj)|neispravn|ne (piti|koristiti|preporučuje)", t): return "no"
     if "zamuć" in t or "mutnoć" in t: return "info"
-    if re.search(r"ispravn|bezbjedn", t): return "ok"
+    if re.search(r"ispravn|bezbjedn", t): return "mozda" if re.search(NEJASNO, t) else "ok"
     return None
 
 def obradi(xml):
@@ -66,7 +69,9 @@ def main():
             print("Greška:", upit, e)
     if not uspjelo: raise SystemExit("Nijedan upit nije uspio; vijesti.json nije mijenjan.")
     for x in stare.values():
-        if x["url"] in POTVRDJENO and x["s"] == "mozda": x["s"] = "ok"
+        # ranije sačuvane "na čekanju" stavke ponovo se ocjenjuju
+        if x["s"] == "mozda" and (x["url"] in POTVRDJENO or (AUTO_ISPRAVNA and ocijeni(x["t"]) == "ok")):
+            x["s"] = "ok"
     json.dump({"provjereno": dt.datetime.now(dt.timezone.utc).isoformat(),
                "stavke": sorted(stare.values(), key=lambda x: x["d"], reverse=True)},
               open("vijesti.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

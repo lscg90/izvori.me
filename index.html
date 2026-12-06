@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="sr-Latn-ME"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>izvori.me — voda za piće u Crnoj Gori</title>
+<title>izvori.me</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="preconnect" href="https://fonts.gstatic.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -23,6 +23,14 @@ main{display:grid;grid-template-columns:3fr 2fr;gap:16px}@media(max-width:800px)
 .leaflet-tooltip.lbl{background:none;border:0;box-shadow:none;padding:0;font:600 11px Figtree,sans-serif;color:var(--ink);text-shadow:0 0 3px #fff,0 0 3px #fff}.lbl:before{display:none}
 path.leaflet-interactive:focus{outline:none}
 footer{padding:16px 0 32px;font-size:12px;color:var(--mut)}a{color:var(--blue)}
+.x{display:none}
+/* telefon: podaci se otvaraju kao kartica odozdo */
+@media(max-width:800px){
+#panel{position:fixed;left:0;right:0;bottom:0;z-index:2000;max-height:70vh;max-height:70svh;border-radius:22px 22px 0 0;padding:0 20px calc(24px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px #0b0a3d4d;overscroll-behavior:contain;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+#panel.open{transform:none;visibility:visible}
+.x{display:block;position:sticky;top:0;width:100%;text-align:right;background:#fff;padding:12px 0 4px}.x button{background:var(--soft);color:var(--ink)}
+body.sheet{padding-bottom:70vh}
+}
 </style></head><body>
 <header><h1 role="img" aria-label="izvori.me"><svg width="702" height="196" viewBox="0 0 702 196" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g clip-path="url(#clip0_198_9)">
@@ -42,7 +50,7 @@ footer{padding:16px 0 32px;font-size:12px;color:var(--mut)}a{color:var(--blue)}
 <path id="stroke0_198_9" d="M505 98C505 138.593 472.093 171.5 431.5 171.5C390.907 171.5 358 138.593 358 98C358 57.4071 390.907 24.5 431.5 24.5C472.093 24.5 505 57.4071 505 98Z"/>
 </defs>
 </svg>
-</h1><p>Voda za piće u Crnoj Gori, na jednom mjestu</p></header>
+</h1></header>
 <div class="wrap">
 <div class="bar"><input id="q" placeholder="Opština, izvorište ili naselje" aria-label="Pretraga"><button id="loc">Moja lokacija</button></div>
 <div id="res"></div><div id="msg" role="status"></div>
@@ -74,8 +82,12 @@ const age=d=>Math.floor((Date.now()-new Date(d))/864e5);
 const STARO=180;
 function status(n){const l=DATA[n].log.find(x=>x.s!=='mozda'&&x.s!=='info');if(!l||age(l.d)>STARO)return'none';return l.s}
 function el(t,txt,p){const e=document.createElement(t);if(txt)e.textContent=txt;if(p)p.appendChild(e);return e}
+function closeSheet(){document.getElementById('panel').classList.remove('open');document.body.classList.remove('sheet')}
+addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 function show(n,note){
   const m=DATA[n],p=document.getElementById('panel'),l=m.log[0];p.textContent='';
+  el('button','Zatvori ✕',el('div','',p)).onclick=closeSheet;p.firstChild.className='x';
+  p.classList.add('open');document.body.classList.add('sheet');p.scrollTop=0;document.activeElement.blur();
   el('h2',n,p);if(note)el('p',note,p);
   const b=el('span',ST[status(n)][0],p);b.className='badge';b.style.background=ST[status(n)][1];
   if(l){el('p',`Posljednja pronađena objava: ${fmt(l.d)} (prije ${age(l.d)} dana)${l.scope?' · odnosi se na: '+l.scope:''}`,p)}

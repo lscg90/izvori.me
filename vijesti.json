@@ -1,6 +1,22 @@
 {
- "provjereno": "2026-12-22T08:59:07.073181+00:00",
+ "provjereno": "2026-12-22T16:51:58.191192+00:00",
  "stavke": [
+  {
+   "opstina": "Podgorica",
+   "d": "2026-12-22",
+   "s": "boil",
+   "t": "Vodu sa Mareze prokuvati prije upotrebe",
+   "src": "Radio televizija Nikšić",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JWmdaNWZnMUpId0pTVVhHX0JuWDhPT0pyOHBESVRzblJlVkZueHlVLUJITXRDMVRIVFBkVklwVkJSR3ZMWFU3bTU3bDVudFRSNWN6ZWUwUWcwd1JJeUpnSHNwQmFWa1RMMHdQNWhSSUVNQQ?oc=5"
+  },
+  {
+   "opstina": "Budva",
+   "d": "2026-12-22",
+   "s": "no",
+   "t": "Ni u Budvi voda nije za piće zbog zamućenosti",
+   "src": "Portal Analitika",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUFlPeUlzZ2l4cF9ncnZ0S1VlZE1GQ0w1bUxXbDRUZnpoSEtDXzRsVk5ySjRGTWRJZFdrS2twTjdiZGdQalExOC01WWlWVzFkbDNacmpWRFdyUVlzeWNkVTU1Q0JXd0tmNWJGMnNTOUc2UHZFNDlnU2s4anRkaFFIMkd4V1Q0SXota05J?oc=5"
+  },
   {
    "opstina": "Podgorica",
    "d": "2026-12-21",

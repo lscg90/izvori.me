@@ -1,6 +1,14 @@
 {
- "provjereno": "2026-12-24T03:20:39.686869+00:00",
+ "provjereno": "2026-12-24T11:33:53.428444+00:00",
  "stavke": [
+  {
+   "opstina": "Cetinje",
+   "d": "2026-12-24",
+   "s": "no",
+   "t": "Voda na Cetinju nije ispravna za piće",
+   "src": "Portal Analitika",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT01PM3dPS3BFQVhvdHVyN1Q3WGJuTnFCMUVkSlNhRDhJQWtGcFlJSU53ZzM5TVdFajR4TTJ4Ui1tV3QwUUpvU2hvS0NhQnlxZldUaG5ZazJMbXJvaHlFaXhQUmVrRUNaYjV0VlJEUzJ6dEZPX1hCSEtfSENtQzlYRg?oc=5"
+  },
   {
    "opstina": "Podgorica",
    "d": "2026-12-22",

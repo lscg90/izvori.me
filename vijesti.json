@@ -1,6 +1,22 @@
 {
- "provjereno": "2026-12-25T13:55:27.199549+00:00",
+ "provjereno": "2026-12-25T19:53:26.058834+00:00",
  "stavke": [
+  {
+   "opstina": "Podgorica",
+   "d": "2026-12-25",
+   "s": "ok",
+   "t": "Voda sa Mareze ispravna za piće",
+   "src": "Portal Analitika",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11RXJQcERVZUhKbUtVTXJ4V0xFblJWanI2VWFISmEzRzR2ZUVUb0lYdC14YmlaaVhETnpYWTU5Nk5wY2FpUDM0eTNHNjZRaG1nX21lWjI5Nk1QU2lmaTJWZjlqYllnSTJMd2NXZ24tMzVSQWpGLXRXSzhhRQ?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-12-25",
+   "s": "ok",
+   "t": "ДАН - Mareza ponovo bezbjedna za piće, voda se može konzumirati",
+   "src": "Dan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZW5tU2lxWERVNjROal9KYnFpOE54WDU2WVZCUWJPc3lxTWRZclEwQmFoWkd3TjdWV3A5ZUlVNHpwY3VmeU1EdzhZWTRvc0hjNjk5VXNOSklibFRjVDJraUNEbVY2ekFfSEVSc3pJUHBzVGJUUmtBNVJPUi1kOUJJUEVSWFcwdEZhYXVFN21ZSlBCVEpB?oc=5"
+  },
   {
    "opstina": "Cetinje",
    "d": "2026-12-24",

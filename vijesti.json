@@ -1,5 +1,5 @@
 {
- "provjereno": "2026-12-27T01:34:36.765136+00:00",
+ "provjereno": "2026-12-27T08:54:06.259049+00:00",
  "stavke": [
   {
    "opstina": "Podgorica",
@@ -40,6 +40,22 @@
    "t": "Vodovod Nikšić: Voda bezbjedna za piće",
    "src": "CdM",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JZmFSRzZtQnhfZFBzX0RmQ2tMS0RqQkc0ZHVJY3Njd2dBbGlHM1k5dmZRd3ZmY2NqR2M0WkJlNHFqbkI3SWUyRHJYUE9fMzlyNjRGa1RRTFY5UDRFRmQyTVhjclQzOU9wNFUtT0NxXzVlbG8?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-12-25",
+   "s": "ok",
+   "t": "Voda sa Mareze ispravna za piće",
+   "src": "CdM",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xY2k1WXYwVlkzZlVYQ2gzVnlWZE85cFlBbmhxaUpKdUpsbnFORThDVVFnM0hndW9IVHJIUWhZaVB6MzE2QnBMSk93MkgtN0NVN0wtOF8yVDMzM1U2UlJkWE5rMHhlNkRxUlBGY0J3?oc=5"
+  },
+  {
+   "opstina": "Nikšić",
+   "d": "2026-12-25",
+   "s": "ok",
+   "t": "Vodovod Nikšić: Voda bezbjedna za piće",
+   "src": "CdM",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Xbkk3N2VUejQ4cm4wRHNWbnBtaGhaNW1mQUh4bVo5eGJmUUpLaTZKaDdqZGRZMGM3Y2dLTlJhMFRadFY0MkVxM25EM0JjRFR6N18wQWJnOGYweXNDQXdkZ1l4ZEVJckR1bHRmcW5iYXh4UQ?oc=5"
   },
   {
    "opstina": "Cetinje",

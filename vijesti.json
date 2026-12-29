@@ -1,5 +1,5 @@
 {
- "provjereno": "2026-12-29T02:30:34.482466+00:00",
+ "provjereno": "2026-12-29T11:07:28.353825+00:00",
  "stavke": [
   {
    "opstina": "Podgorica",
@@ -46,7 +46,7 @@
    "d": "2026-12-25",
    "s": "ok",
    "t": "Voda sa Mareze ispravna za piće",
-   "src": "Cafe del Montenegro",
+   "src": "CdM",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xY2k1WXYwVlkzZlVYQ2gzVnlWZE85cFlBbmhxaUpKdUpsbnFORThDVVFnM0hndW9IVHJIUWhZaVB6MzE2QnBMSk93MkgtN0NVN0wtOF8yVDMzM1U2UlJkWE5rMHhlNkRxUlBGY0J3?oc=5"
   },
   {
@@ -56,6 +56,14 @@
    "t": "Vodovod Nikšić: Voda bezbjedna za piće",
    "src": "Cafe del Montenegro",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Xbkk3N2VUejQ4cm4wRHNWbnBtaGhaNW1mQUh4bVo5eGJmUUpLaTZKaDdqZGRZMGM3Y2dLTlJhMFRadFY0MkVxM25EM0JjRFR6N18wQWJnOGYweXNDQXdkZ1l4ZEVJckR1bHRmcW5iYXh4UQ?oc=5"
+  },
+  {
+   "opstina": "Podgorica",
+   "d": "2026-12-25",
+   "s": "ok",
+   "t": "Voda sa Mareze ispravna za piće",
+   "src": "CdM",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVOFhzdUpoM0FUTHZ6cUFLZEZhQUhPMzhKaXJTd1B5am50M19FcWJLQ2hmM2xxdlZrcHgxSlVLLVRtcFJ2VjlMbXpzd1VKT1lpRUt5QXpqelppVGNjUnh2ZGEwbXRILVZvU0t6TzVUdw?oc=5"
   },
   {
    "opstina": "Cetinje",

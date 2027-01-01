@@ -1,6 +1,14 @@
 {
- "provjereno": "2027-01-01T00:43:42.370055+00:00",
+ "provjereno": "2027-01-01T08:26:54.631840+00:00",
  "stavke": [
+  {
+   "opstina": "Podgorica",
+   "d": "2026-12-31",
+   "s": "no",
+   "t": "Voda sa Mareze nije za piće",
+   "src": "Cafe del Montenegro",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tWEhyTndOSGVZVjU5VkFCbnhleFhIRDNMQ2h2WVppdFRWY21tRlRpenp0cVBZZE5aQmlNTGg5NUFQMkFMd3VfWjJFUUZYNWJad3lkbHF5cGhiMFd2MHIwNWg5bjBHTXM?oc=5"
+  },
   {
    "opstina": "Cetinje",
    "d": "2026-12-30",
@@ -62,7 +70,7 @@
    "d": "2026-12-25",
    "s": "ok",
    "t": "Voda sa Mareze ispravna za piće",
-   "src": "CdM",
+   "src": "Cafe del Montenegro",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xY2k1WXYwVlkzZlVYQ2gzVnlWZE85cFlBbmhxaUpKdUpsbnFORThDVVFnM0hndW9IVHJIUWhZaVB6MzE2QnBMSk93MkgtN0NVN0wtOF8yVDMzM1U2UlJkWE5rMHhlNkRxUlBGY0J3?oc=5"
   },
   {
